@@ -18,14 +18,14 @@ Read `docs/build-plan.md` for what to build and in what order. Read `design/bran
 - **The repository is public, and its history is permanent.** Never commit drafts, notes, or anything about Raj's employer beyond the exact text in `content/`. This applies to commit messages too.
 - **Employer content stays as written.** The Ark Biotech text in `content/` has been reviewed for what can be said publicly. Do not add detail, names of tools, methods, products, customers or results about Ark work, in copy, alt text, comments or commit messages.
 - **Raj reviews everything before it goes live.** Nothing moves to the custom domain without his sign-off.
-- **No job-seeking language.** No availability lines and no "hire me" calls to action. Contact is an email address.
+- **No calls to action.** Contact is an email address.
 
 ## Structure
 
 - One folder per page, each holding `index.html`, so URLs end in a slash: `/work/`, `/about/`.
 - Pages: `/`, `/work/`, `/work/capacitive-deionization/`, `/work/electrodialysis/`, `/work/co2-electro-reduction/`, `/work/multi-layered-cell-simulation/`, `/publications/`, `/teaching/`, `/about/`, `/cv/`. A `/writing/` section is planned later; build nothing for it unless asked.
 - `.nojekyll` at the root keeps GitHub Pages from running Jekyll.
-- One stylesheet, `assets/css/site.css`, built on CSS custom properties generated from `design/tokens.json`. Light values in `:root`, dark values under `@media (prefers-color-scheme: dark)`. No theme toggle.
+- One stylesheet, `assets/css/site.css`, built on CSS custom properties generated from `design/tokens.json`. The site is light only: one set of values in `:root`, `color-scheme: light`, and `<meta name="color-scheme" content="light">` on every page. No dark theme and no toggle.
 - Fonts in `assets/fonts/`, images in `assets/img/`, KaTeX in `assets/katex/`.
 - All internal links are root-relative (`/work/`), so they work the same on `arunrajbalaji.github.io` and on the custom domain.
 
@@ -55,7 +55,7 @@ The two PDFs linked from the old site must keep resolving. Recreate these paths 
 
 - Pre-size every raster image to two widths and serve with `srcset` and `sizes`. Never commit a multi-megapixel original to a page.
 - Every image has alt text. Figures on case-study pages also have a one-line caption.
-- Published paper figures sit on the `plate` token in both themes. Never invert or recolour them.
+- Published paper figures sit on the `plate` token. Never recolour them.
 - Schematics drawn for the site are inline SVG using the tokens (see `design/brand.md`, Figures).
 
 ## Quality bar
@@ -63,7 +63,7 @@ The two PDFs linked from the old site must keep resolving. Recreate these paths 
 - Valid, semantic HTML: one `h1` per page, landmarks, a skip link.
 - Every page has a unique `<title>` and meta description (given in `content/` for new pages), plus Open Graph tags.
 - Works at 320 px wide with no horizontal scroll. Tap targets at least the `tap` token.
-- Text contrast meets WCAG AA in both themes.
+- Text contrast meets WCAG AA.
 - Preview locally with `python3 -m http.server` from the repository root.
 
 ## Contacts and links

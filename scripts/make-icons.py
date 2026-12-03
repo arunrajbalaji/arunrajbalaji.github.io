@@ -9,8 +9,8 @@ Run by hand when the mark or the accent colour changes: scripts/make-icons.py
 
 The letters are drawn as outlines from IBM Plex Mono Medium, read from
 _local/fonts/ (which git ignores), so the icons need no font to render.
-Colours come from design/tokens.json. The SVG follows the system theme;
-the PNG and ICO files use the light values.
+Colours come from design/tokens.json. The site is light only, so every
+icon uses the same accent and on-accent values.
 """
 
 import io
@@ -84,14 +84,13 @@ def main() -> None:
     tokens = json.loads((ROOT / "design" / "tokens.json").read_text(encoding="utf-8"))
     colors = {t["name"]: t["value"] for t in tokens["color"]["tokens"]}
     light = {k: colors[k]["light"] for k in ("accent", "on-accent")}
-    dark = {k: colors[k]["dark"] for k in ("accent", "on-accent")}
 
     path = letters_path()
     img = ROOT / "assets" / "img"
     img.mkdir(parents=True, exist_ok=True)
 
-    (img / "favicon.svg").write_text(svg(path, light, dark), encoding="utf-8")
     static = svg(path, light, None)
+    (img / "favicon.svg").write_text(static, encoding="utf-8")
     png(static, 32).save(img / "favicon-32.png", optimize=True)
     png(static, 192).save(img / "favicon-192.png", optimize=True)
     png(static, 180).save(ROOT / "apple-touch-icon.png", optimize=True)

@@ -56,27 +56,28 @@
 
 /* tokens:start (generated from design/tokens.json by scripts/tokens-to-css.py) */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   --ground: #F3F4F1;
   --panel: #FFFFFF;
   --inset: #FBFBF9;
   --plate: #FFFFFF;
-  --ink: #16181A;
-  --ink-body: #2B3033;
-  --ink-soft: #3A4045;
-  --ink-muted: #50565B;
-  --rule-strong: #16181A;
-  --rule: #C5C9C6;
+  --ink: #161A18;
+  --ink-body: #2B312E;
+  --ink-soft: #3A413D;
+  --ink-muted: #505753;
+  --rule-strong: #161A18;
+  --rule: #C3CAC5;
   --rule-soft: #E1E4E1;
   --grid: #E9EBE8;
-  --mesh: #8A9093;
-  --accent: #0F7B74;
-  --accent-tint: #DFF1EF;
+  --mesh: #889189;
+  --accent: #077E36;
+  --accent-tint: #DFF1E4;
   --on-accent: #FFFFFF;
   --link: var(--accent);
-  --link-hover: #0A5650;
-  --focus: #16181A;
+  --link-hover: #05602A;
+  --focus: #161A18;
+  --selection: #CBE9D4;
 
   --font-sans: Barlow, "Helvetica Neue", Helvetica, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -115,29 +116,6 @@
   --lede-size: clamp(18px, 1.6vw, 21px);
   --callout-size: clamp(20px, 1.9vw, 24px);
   --nav-gap: clamp(16px, 2.2vw, 28px);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ground: #131517;
-    --panel: #1B1E21;
-    --inset: #171A1C;
-    --plate: #ECEEEB;
-    --ink: #ECEEEB;
-    --ink-body: #D5D8D5;
-    --ink-soft: #C2C6C4;
-    --ink-muted: #A0A6A8;
-    --rule-strong: #7A8186;
-    --rule: #454B50;
-    --rule-soft: #2A2E31;
-    --grid: #24282B;
-    --mesh: #6B7175;
-    --accent: #3CC4B8;
-    --accent-tint: #0F2E2C;
-    --on-accent: #131517;
-    --link-hover: #7ADDD4;
-    --focus: #ECEEEB;
-  }
 }
 /* tokens:end */
 
@@ -217,6 +195,11 @@ a {
 
 a:hover {
   color: var(--link-hover);
+}
+
+::selection {
+  background: var(--selection);
+  color: var(--ink);
 }
 
 :focus-visible {

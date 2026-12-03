@@ -29,24 +29,16 @@ def build() -> str:
     tokens = json.loads(TOKENS.read_text(encoding="utf-8"))
     colors = tokens["color"]["tokens"]
 
-    light = ["  color-scheme: light dark;", ""]
-    light += [f"  --{t['name']}: {css_value(t['value']['light'])};" for t in colors]
-    light.append("")
-    light += [f"  --font-{name}: {stack};" for name, stack in tokens["type"]["families"].items()]
+    # The site is light only, so every colour token has a single "light" value.
+    root = ["  color-scheme: light;", ""]
+    root += [f"  --{t['name']}: {css_value(t['value']['light'])};" for t in colors]
+    root.append("")
+    root += [f"  --font-{name}: {stack};" for name, stack in tokens["type"]["families"].items()]
     for group in ("spacing", "radius", "border", "size", "fluid"):
-        light.append("")
-        light += [f"  --{t['name']}: {t['value']};" for t in tokens[group]["tokens"]]
+        root.append("")
+        root += [f"  --{t['name']}: {t['value']};" for t in tokens[group]["tokens"]]
 
-    # A token that points at another token follows it into the dark theme by itself.
-    dark = [
-        f"    --{t['name']}: {css_value(t['value']['dark'])};"
-        for t in colors
-        if t["value"]["dark"] != t["value"]["light"]
-    ]
-
-    return "\n".join(
-        [START, ":root {", *light, "}", "", "@media (prefers-color-scheme: dark) {", "  :root {", *dark, "  }", "}", END]
-    )
+    return "\n".join([START, ":root {", *root, "}", END])
 
 
 def main() -> int:

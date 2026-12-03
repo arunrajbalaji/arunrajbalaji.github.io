@@ -4,19 +4,19 @@ Work through the phases in order. Stop at the end of each phase so Raj can revie
 
 ## Phase 1: Foundations
 
-1. Generate `assets/css/site.css` from `design/tokens.json`: custom properties for light and dark, a reset, base typography, and the layout primitives in `design/brand.md` (container, gutter, rail, section gap).
+1. Generate `assets/css/site.css` from `design/tokens.json`: custom properties (light only), a reset, base typography, and the layout primitives in `design/brand.md` (container, gutter, rail, section gap).
 2. Self-host Barlow (400, 500, 600), IBM Plex Mono (400, 500) and Source Serif 4 italic (400) as WOFF2, subset to Latin, with `font-display: swap`.
 3. Build the shared header and footer from `design/components/SiteHeader` and `FooterLinks`, and write `scripts/check-chrome.py`.
 4. Export the "rbw" monogram as SVG and PNG favicons and an Apple touch icon.
 5. Write a minimal `404.html` in the site style.
 
-Review: header, footer and type in both themes, at desktop and phone widths.
+Review: header, footer and type at desktop and phone widths.
 
 ## Phase 2: Homepage
 
 Build `/` from `content/home.md` using the Hero, MeshStrip, Section, WorkCard, Callout, ProofRow and FooterLinks components. Draw the card-one schematic as inline SVG; it must stay generic (a physics model and a machine-learning model coupled in one simulation), with nothing specific to any company. Cards two and three use simplified plots redrawn in the site style, as in `design/components/WorkCard/preview.html`.
 
-Review: the whole page in both themes at 1440, 1024, 768, 390 and 320 px.
+Review: the whole page at 1440, 1024, 768, 390 and 320 px.
 
 ## Phase 3: Work and case studies
 
