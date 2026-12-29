@@ -1,6 +1,6 @@
 # Build plan
 
-Work through the phases in order. Stop at the end of each phase so Raj can review on `https://arunrajbalaji.github.io/` before the next one starts.
+Work through the phases in order. Stop at the end of each phase so Raj can review the work locally (`python3 -m http.server` from the repository root, with screenshots at the listed widths) before the next one starts. Nothing is pushed until he has signed off locally; once pushed, it appears on `https://arunrajbalaji.github.io/`.
 
 ## Phase 1: Foundations
 
@@ -20,8 +20,8 @@ Review: the whole page at 1440, 1024, 768, 390 and 320 px.
 
 ## Phase 3: Work and case studies
 
-1. Build `/work/` from `content/work.md`. Card two needs a new generic schematic of a simulation running beside a live experiment.
-2. Port the four case studies from the live site into `/work/<slug>/`, adding the titles and leads from `content/case-studies.md` and applying its edits. Set equations with KaTeX. Recover the figures at the best resolution available and pre-size them.
+1. Build `/work/` from `content/work.md`. Card two needs a new generic schematic of a simulation running beside a live experiment. Then point homepage card one, which links to itself (`#hybrid-simulation`) for now, at the hybrid section of `/work/`.
+2. Port the four case studies from the live site into `/work/<slug>/`, adding the titles and leads from `content/case-studies.md` and applying its edits. As each one is built, point its homepage card (which links to itself for now: `#capacitive-deionization`, `#electrodialysis`) at it. Set equations with KaTeX. Recover the figures at the best resolution available and pre-size them.
 
 Review: each case study against its live original, checking that no section, equation or figure was lost.
 

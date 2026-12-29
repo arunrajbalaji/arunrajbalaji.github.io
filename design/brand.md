@@ -49,7 +49,7 @@ The personal site of Raj Balaji-Wright, a computational scientist. The look is a
 - Draw axes and primary data in `ink`. Draw earlier or secondary series in `mesh` and `rule`. Draw the one highlighted series in `accent`.
 - Set axis labels and legends in `figure-label`. Set box titles in schematics in `figure-title`.
 - Give every figure alt text. On case-study pages, give it a caption too.
-- Cite a paper exactly: journal, volume, article number and year, linked to its DOI.
+- On the Publications page and in case studies, cite a paper exactly: journal, volume, article number and year, linked to its DOI. On a work card, use the short form instead: "Published in Physical Review Fluids, 2024", with the journal and year linked to the DOI.
 
 ## The mark
 

@@ -17,7 +17,7 @@ Read `docs/build-plan.md` for what to build and in what order. Read `design/bran
 - **No third-party requests.** No CDNs, no Google Fonts, no analytics, no embeds. Fonts are self-hosted WOFF2 files. KaTeX is copied into the repository and loaded only on pages with equations.
 - **The repository is public, and its history is permanent.** Never commit drafts, notes, or anything about Raj's employer beyond the exact text in `content/`. This applies to commit messages too.
 - **Employer content stays as written.** The Ark Biotech text in `content/` has been reviewed for what can be said publicly. Do not add detail, names of tools, methods, products, customers or results about Ark work, in copy, alt text, comments or commit messages.
-- **Raj reviews everything before it goes live.** Nothing moves to the custom domain without his sign-off.
+- **Raj reviews everything locally before it is pushed.** Never push to GitHub until he has reviewed the change on a local preview and signed off. Nothing moves to the custom domain without his sign-off either.
 - **No calls to action.** Contact is an email address.
 
 ## Structure

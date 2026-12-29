@@ -41,7 +41,7 @@ As Senior Modeler, I helped design and launch the first version of a real-time b
 
 *[Four work cards: figure, title, one sentence and the reference. Each links to its case study.]*
 
-1. **Simulating a whole cell without resolving every pore.** Full-cell simulations of capacitive deionization over many charge cycles, with nanometer pores handled analytically. — Desalination 587, 117924 (2024) → `/work/capacitive-deionization/`
-2. **A 1D model for a chaotic 3D flow.** An eddy diffusivity measured from experiment turns chaotic electroconvection into a steady 1D problem. — Phys. Rev. Fluids 9, 023701 (2024) → `/work/electrodialysis/`
+1. **Simulating a whole cell without resolving every pore.** Full-cell simulations of capacitive deionization over many charge cycles, with nanometer pores handled analytically. — Published in Desalination, 2024 → `/work/capacitive-deionization/`
+2. **A 1D model for a chaotic 3D flow.** An eddy diffusivity measured from experiment turns chaotic electroconvection into a steady 1D problem. — Published in Physical Review Fluids, 2024 → `/work/electrodialysis/`
 3. **A 3D model of a two-phase catalyst, cheap enough to explore designs.** A reduced model of CO2 electroreduction catalysts in which gas and liquid pathways are intermixed. — Papers in preparation → `/work/co2-electro-reduction/`
 4. **One solver for any stack of electrochemical layers.** A general 1D simulation platform in which each layer of a cell is described in an input file. — Paper in preparation → `/work/multi-layered-cell-simulation/`

@@ -7,10 +7,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Source+Serif+4:ital,wght@0,400;1,400&amp;display=swap">
 <style>
   body { margin: 0; padding: var(--space-20, 20px); background: var(--ground, #F3F4F1); color: var(--ink, #161A18); font-family: var(--font-sans, Barlow, "Helvetica Neue", Helvetica, sans-serif); }
-  .rb-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(var(--card-min, 290px), 100%), 1fr)); gap: var(--space-20, 20px); max-width: 720px; }
+  .rb-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-20, 20px); }
+  @media (min-width: 973px) { .rb-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .rb-card { display: flex; flex-direction: column; background: var(--panel, #FFFFFF); border: var(--border-hairline, 1px) solid var(--rule, #C3CAC5); border-radius: var(--radius-none, 0); }
   .rb-figure { border-bottom: var(--border-hairline, 1px) solid var(--rule, #C3CAC5); background-color: var(--inset, #FBFBF9); background-image: linear-gradient(var(--grid, #E9EBE8) 1px, transparent 1px), linear-gradient(90deg, var(--grid, #E9EBE8) 1px, transparent 1px); background-size: var(--space-16, 16px) var(--space-16, 16px); }
-  .rb-figure svg { display: block; width: 100%; height: auto; }
+  .rb-figure svg { display: block; width: 100%; height: auto; max-height: var(--card-figure-max, 240px); }
   .rb-axis { fill: none; stroke: var(--ink, #161A18); stroke-width: 1.25; }
   .rb-series-hi { fill: none; stroke: var(--accent, #077E36); stroke-width: 2.25; }
   .rb-point { fill: var(--panel, #FFFFFF); stroke: var(--ink, #161A18); stroke-width: 1.25; }
@@ -55,7 +56,7 @@
     <div class="rb-card-body">
       <h3 class="rb-card-title"><a href="/work/electrodialysis/">A 1D model for a chaotic 3D flow</a></h3>
       <p class="rb-card-text">Chaotic electroconvection near membranes normally demands unsteady 3D simulation. With velocity fields measured by collaborators at RWTH Aachen, we computed an eddy diffusivity that turns the problem into a steady 1D solve.</p>
-      <p class="rb-meta"><a href="https://doi.org/10.1103/PhysRevFluids.9.023701">Phys. Rev. Fluids 9, 023701 (2024)</a></p>
+      <p class="rb-meta">Published in <a href="https://doi.org/10.1103/PhysRevFluids.9.023701">Physical Review Fluids, 2024</a></p>
     </div>
   </article>
   <article class="rb-card">
